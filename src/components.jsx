@@ -4,6 +4,12 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { cases, guides, productFamilies, solutions } from "./data/site";
 
 
+
+
+export function SectionHeading({ eyebrow, title, copy, light = false }) {
+  return <div className={`section-heading ${light ? "section-heading-light" : ""}`}><span className="eyebrow">{eyebrow}</span><h2>{title}</h2>{copy && <p>{copy}</p>}</div>;
+}
+
 export function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
@@ -34,4 +40,3 @@ export function Header() {
       </div>}
     </header>
   );
-}
