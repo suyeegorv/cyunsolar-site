@@ -110,8 +110,9 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .aside-line { display: block; width: 52px; height: 3px; margin-bottom: 18px; background: var(--color-brand); }
 .text-link { display: inline-flex; align-items: center; gap: 7px; width: fit-content; color: var(--color-primary); font-size: 13px; font-weight: 700; }
 .text-link:hover { color: var(--color-focus); }
-.section-intro .text-link { color: var(--color-brand); }
-.section-intro .text-link:hover { color: var(--color-brand-hover); }
+.section-intro .text-link, .section-tint .text-link, .section-dark .text-link { color: var(--color-brand); }
+.section-intro .text-link:hover, .section-tint .text-link:hover, .section-dark .text-link:hover { color: var(--color-brand-hover); }
+.section-tint .eyebrow, .section-dark .eyebrow { color: var(--color-brand); }
 .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
 .home-product-grid { grid-template-columns: repeat(3, 1fr); }
 .product-card { overflow: hidden; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); transition: transform .18s ease, box-shadow .18s ease; }
