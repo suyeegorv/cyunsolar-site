@@ -29,6 +29,13 @@ export const productFamilies = [
     copy: "Battery products for storing collected energy for later use.",
     image: "/assets/images/product-solar-battery.jpg",
     series: ["Solar Power Station", "Rack Mounted Lithium Battery", "Wall Mounted Lithium Battery", "Lithium Battery", "Gel battery"],
+    products: [
+      { slug: "solar-power-station", title: "Solar Power Station", copy: "Portable 500W/1000W/2000W power station with 1kWh/2kWh/4kWh capacity options.", image: "/assets/images/batteries/battery-solar-power-station.jpg", features: ["Pure sine wave inverter", "1kWh / 2kWh / 4kWh capacity options", "LiFePO4 battery", "Portable design"], specs: [["Rated power", "500W / 1,000W / 2,000W"], ["Capacity", "1kWh / 2kWh / 4kWh"], ["PV max", "500W / 1,000W / 1,200W"], ["Max. efficiency", "90%"]] },
+      { slug: "rack-mounted-lithium", title: "Rack Mounted Lithium Battery", copy: "LiFePO4 rack battery with Grade A cells and long-cycle storage capability.", image: "/assets/images/batteries/battery-rack-mounted.jpg", features: ["LiFePO4 battery chemistry", "Serial and parallel options", "Intelligent BMS", "RS485 / CAN / RS232 communication"], specs: [["Voltage per unit", "25.6V"], ["Capacity", "200Ah"], ["Max. discharge current", "100A"], ["Max. charging current", "100A"]] },
+      { slug: "wall-mounted-lithium", title: "Wall Mounted Lithium Battery", copy: "Wall-mounted LiFePO4 battery with intelligent BMS and multiple communication options.", image: "/assets/images/batteries/battery-wall-mounted.jpg", features: ["LiFePO4 battery chemistry", "Serial and parallel options", "Maintenance-free design", "Wall-mounted format"], specs: [["Voltage per unit", "51.2V"], ["Capacity", "200Ah"], ["Max. discharge current", "150A"], ["Max. charging current", "100A"]] },
+      { slug: "gel-battery", title: "Gel Battery", copy: "Sealed lead-acid GEL deep-cycle battery for solar system applications.", image: "/assets/images/batteries/battery-gel.jpg", features: ["High corrosion resistance", "Deep-cycle discharge capability", "Excellent charge acceptance", "Sealed lead-acid GEL design"], specs: [["Nominal voltage", "12V"], ["Nominal capacity", "100Ah"], ["Design life", "10 years"], ["Max. discharge current", "100A"]] },
+      { slug: "lithium-51v", title: "Lithium Battery 51.2V", copy: "51.2V 200Ah LiFePO4 battery for off-grid solar system applications.", image: "/assets/images/batteries/battery-lithium-51v.jpg", features: ["LiFePO4 battery chemistry", "6000+ cycle reference", "Intelligent BMS", "Serial and parallel options"], specs: [["Voltage per unit", "51.2V"], ["Capacity", "200Ah"], ["Max. discharge current", "150A"], ["Max. charging current", "100A"]] },
+    ],
   },
   {
     slug: "rv-inverters",

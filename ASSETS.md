@@ -19,6 +19,11 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/inverters/inverter-sygep-dual-voltage.jpg` | `https://www.suyeego.com/wp-content/uploads/2025/05/7-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
 | `/assets/images/inverters/inverter-sygplus.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/04/9-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
 | `/assets/images/inverters/inverter-syghb.jpg` | `https://www.suyeego.com/wp-content/uploads/2023/08/%E6%9C%AA%E6%A0%87%E9%A2%98-4-2-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/batteries/battery-solar-power-station.jpg` | `https://www.suyeego.com/wp-content/uploads/2026/04/810-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
+| `/assets/images/batteries/battery-rack-mounted.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E4%B8%BB%E5%9B%BE6-2-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
+| `/assets/images/batteries/battery-wall-mounted.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E4%B8%BB%E5%9B%BE3-1-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
+| `/assets/images/batteries/battery-gel.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/%E6%9C%AA%E6%A0%87%E9%A2%98-1-1-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
+| `/assets/images/batteries/battery-lithium-51v.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/%E6%9C%AA%E6%A0%87%E9%A2%98-8-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
 | `/assets/images/placeholder.svg` | placeholder | fallback for unavailable product photography | existing |
 
 Generated count: 0. Approved additional count: 11. No arbitrary image URLs are used in source code.
