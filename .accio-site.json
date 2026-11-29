@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "siteId": "cxvy7tlg4tpyzdec",
+  "siteIdSyncStatus": "synced",
+  "name": "cyun",
+  "kind": "react-vite",
+  "devCommand": "vite",
+  "buildCommand": "vite build",
+  "outputDir": "dist",
+  "entry": "index.html",
+  "databaseUrl": "",
+  "createdBy": "accio-site-builder",
+  "createdAt": "2026-11-28T01:59:45.827Z"
+}
