@@ -7,15 +7,21 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
   const [productsDismissed, setProductsDismissed] = useState(false);
+  const [supportOpen, setSupportOpen] = useState(false);
+  const [supportDismissed, setSupportDismissed] = useState(false);
   const location = useLocation();
   const dropdownRef = useRef(null);
+  const supportDropdownRef = useRef(null);
   useEffect(() => {
     setProductsOpen(false);
     setProductsDismissed(false);
+    setSupportOpen(false);
+    setSupportDismissed(false);
   }, [location.pathname]);
   useEffect(() => {
     const handlePointerDown = (event) => {
       if (dropdownRef.current && !dropdownRef.current.contains(event.target)) setProductsOpen(false);
+      if (supportDropdownRef.current && !supportDropdownRef.current.contains(event.target)) setSupportOpen(false);
     };
     document.addEventListener("pointerdown", handlePointerDown);
     return () => document.removeEventListener("pointerdown", handlePointerDown);
@@ -43,9 +49,9 @@ export function Header() {
             </div>
           </div>
           {links.map(([label, href]) => <NavLink key={href} className={({ isActive }) => isActive ? "active" : ""} to={href}>{label}</NavLink>)}
-          <div className={`nav-dropdown support-dropdown ${supportActive ? "active" : ""}`}>
-            <NavLink className="nav-dropdown-trigger" to="/support" aria-haspopup="true" aria-expanded={supportActive}>Support <ChevronDown size={13} /></NavLink>
-            <div className="nav-dropdown-menu" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`}>{policy.title}</Link>)}<Link to="/support/solar-system-configuration">Solar system configuration</Link></div>
+          <div ref={supportDropdownRef} className={`nav-dropdown support-dropdown ${supportActive ? "active" : ""} ${supportOpen ? "is-open" : ""}`} onMouseEnter={() => { if (!supportDismissed) setSupportOpen(true); }} onMouseLeave={() => { setSupportDismissed(false); setSupportOpen(false); }}>
+            <NavLink className="nav-dropdown-trigger" to="/support" aria-haspopup="true" aria-expanded={supportOpen} onFocus={() => setSupportOpen(true)} onClick={(event) => { event.preventDefault(); setSupportDismissed(false); setSupportOpen((value) => !value); }}>Support <ChevronDown size={13} /></NavLink>
+            <div className="nav-dropdown-menu" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`} onFocus={() => setSupportOpen(true)} onClick={(event) => { setSupportDismissed(true); setSupportOpen(false); event.currentTarget.blur(); }}>{policy.title}</Link>)}<Link to="/support/solar-system-configuration" onFocus={() => setSupportOpen(true)} onClick={(event) => { setSupportDismissed(true); setSupportOpen(false); event.currentTarget.blur(); }}>Solar system configuration</Link></div>
           </div>
         </nav>
         <Link className="header-cta" to="/contact">Request information <ArrowUpRight size={16} /></Link>
