@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { BrowserRouter, Link, Route, Routes, useParams } from "react-router-dom";
 import { ArrowUpRight, Check, Mail, MapPin, PhoneCall } from "lucide-react";
 import { Accordion, cases, Footer, guides, Header, InquiryBand, PageIntro, ProductCard, productFamilies, SectionHeading, solutions } from "./components";
