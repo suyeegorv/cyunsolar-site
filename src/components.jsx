@@ -1,11 +1,25 @@
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ChevronDown, Mail, Menu, X, SunMedium } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { cases, guides, productFamilies, solutions } from "./data/site";
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const [productsOpen, setProductsOpen] = useState(false);
+  const [productsDismissed, setProductsDismissed] = useState(false);
   const location = useLocation();
+  const dropdownRef = useRef(null);
+  useEffect(() => {
+    setProductsOpen(false);
+    setProductsDismissed(false);
+  }, [location.pathname]);
+  useEffect(() => {
+    const handlePointerDown = (event) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) setProductsOpen(false);
+    };
+    document.addEventListener("pointerdown", handlePointerDown);
+    return () => document.removeEventListener("pointerdown", handlePointerDown);
+  }, []);
   const productsActive = location.pathname.startsWith("/products");
   const links = [
     ["Solutions", "/solutions"],
@@ -21,10 +35,10 @@ export function Header() {
           <span><strong>CHUNYUN</strong><small>NEW ENERGY</small></span>
         </Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
-          <div className={`nav-dropdown ${productsActive ? "active" : ""}`}>
-            <NavLink className="nav-dropdown-trigger" to="/products" aria-haspopup="true" aria-expanded={productsActive}>Products <ChevronDown size={13} /></NavLink>
+<div ref={dropdownRef} className={`nav-dropdown ${productsActive ? "active" : ""} ${productsOpen ? "is-open" : ""}`} onMouseEnter={() => { if (!productsDismissed) setProductsOpen(true); }} onMouseLeave={() => { setProductsDismissed(false); setProductsOpen(false); }}>
+            <NavLink className="nav-dropdown-trigger" to="/products" aria-haspopup="true" aria-expanded={productsOpen} onFocus={() => setProductsOpen(true)} onClick={() => setProductsOpen((value) => !value)}>Products <ChevronDown size={13} /></NavLink>
             <div className="nav-dropdown-menu" aria-label="Product categories">
-              {productFamilies.map((item) => <Link key={item.slug} to={`/products/${item.slug}`}>{item.title}</Link>)}
+              {productFamilies.map((item) => <Link key={item.slug} to={`/products/${item.slug}`} onFocus={() => setProductsOpen(true)} onClick={(event) => { setProductsDismissed(true); setProductsOpen(false); event.currentTarget.blur(); }}>{item.title}</Link>)}
             </div>
           </div>
           {links.map(([label, href]) => <NavLink key={href} className={({ isActive }) => isActive ? "active" : ""} to={href}>{label}</NavLink>)}
