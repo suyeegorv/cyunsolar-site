@@ -60,7 +60,14 @@ export const productFamilies = [
     kicker: "Control",
     copy: "Controller products for managing the relationship between panels and batteries.",
     image: "/assets/images/product-charge-controller.jpg",
-    series: ["SC-ZT PWM Solar Charge Controller", "SYGSC MPPT Solar Controller", "SC-MPPT-HQ MPPT Solar Charge Controller", "500V MPPT Solar Controller"],
+    series: ["PWM Solar Charge Controller", "SYGSC MPPT Solar Controller", "MPPT solar charge controller", "500V MPPT solar controller"],
+    products: [
+      { slug: "pwm-sc-zt", title: "PWM Solar Charge Controller", copy: "12V/24V PWM controller with automatic battery identification and 10A to 60A options.", image: "/assets/images/charge-controllers/controller-pwm-sc-zt.png", features: ["12V/24V automatic identification", "Lead-acid, gel and lithium battery support", "100V maximum PV input", "10A to 60A charging options"], specs: [["System voltage", "12V / 24V Auto"], ["Max. PV voltage", "100V"], ["Charging current", "10A - 60A"], ["Control mode", "PWM"]] },
+      { slug: "sygsc-mppt", title: "SYGSC MPPT Solar Controller", copy: "High-voltage MPPT solar system controller with 120A charging capacity.", image: "/assets/images/charge-controllers/controller-sygsc-mppt.jpg", features: ["24V to 192V battery options", "60A / 120A charging options", "60V to 480Vdc PV range", "Lead-acid, lithium and LiFePO4 support"], specs: [["Maximum charging current", "120A"], ["Battery voltage", "24V / 48V / 96V / 120V / 192V"], ["Max. PV open-circuit voltage", "480Vdc"], ["Max. PV power", "6,000W"]] },
+      { slug: "sc-mppt-hq", title: "SC-MPPT-HQ Solar Charge Controller", copy: "12V/24V/48V MPPT controller with 60A charging current and fast tracking.", image: "/assets/images/charge-controllers/controller-sc-mppt-hq.jpg", features: ["12V/24V/36V/48V automatic identification", "Maximum power point tracking", "98% MPPT tracking efficiency", "Lead-acid, gel and lithium support"], specs: [["System voltage", "12V / 24V / 36V / 48V Auto"], ["Max. PV voltage", "180V (25°C)"], ["Charging current", "60A"], ["MPPT tracking efficiency", ">98%"]] },
+      { slug: "500v-120a-mppt", title: "500V MPPT Solar Controller", copy: "High-voltage 48V MPPT controller with 120A charging and 6kW PV support.", image: "/assets/images/charge-controllers/controller-500v-120a.jpg", features: ["48V battery system", "60V to 450Vdc MPPT range", "Built-in anti-dust kit", "Optional WiFi and BMS communication"], specs: [["Maximum charging current", "120A"], ["Battery voltage", "48Vdc"], ["Max. PV voltage", "500Vdc"], ["Max. PV power", "6,000W"]] },
+      { slug: "mppt-60a", title: "MPPT Solar Charge Controller 60A", copy: "12V/24V/48V MPPT controller with 40A to 60A options and 160V PV input.", image: "/assets/images/charge-controllers/controller-mppt-60a.jpg", features: ["12V/24V/48V automatic identification", "40A / 50A / 60A options", "160V maximum PV input", "98% MPPT tracking efficiency"], specs: [["System voltage", "12V / 24V / 36V / 48V Auto"], ["Max. PV voltage", "160V"], ["Charging current", "40A - 60A"], ["MPPT tracking efficiency", ">98%"]] },
+    ],
   },
   {
     slug: "solar-systems",
