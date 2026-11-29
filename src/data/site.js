@@ -6,6 +6,9 @@ export const productFamilies = [
     copy: "Panel products for turning sunlight into the DC power a system can use.",
     image: "/assets/images/product-solar-panel.jpg",
     series: ["SYGSP Solar Panel"],
+    products: [
+      { slug: "sygsp-solar-panel", title: "SYGSP Solar Panel", copy: "Mono shingled solar panel with 100W to 550W power options for solar power systems.", image: "/assets/images/catalog/panel-sygsp.avif", features: ["Mono shingled cell technology", "Low hot-spot and shading loss risk", "IP68 junction box", "25-year warranty reference"], specs: [["Power range", "100W - 550W"], ["Cell size", "210mm x 210mm"], ["Panel dimensions", "2150 x 1120 x 35mm"], ["Cell layout", "210 x 30"]] },
+    ],
   },
   {
     slug: "solar-inverters",
@@ -76,6 +79,9 @@ export const productFamilies = [
     copy: "A system-level starting point for off-grid, on-grid, RV and solar-pump discussions.",
     image: "/assets/images/product-solar-system.jpg",
     series: ["Off-grid solar system", "On-grid solar system", "RV solar system", "Solar pump system"],
+    products: [
+      { slug: "solar-system-kit", title: "Solar System", copy: "Customizable home and balcony solar kit from 5kW to 70kW with generation, storage and monitoring.", image: "/assets/images/catalog/system-solar-kit.jpg", features: ["450W mono solar panel array", "5kW hybrid inverter with built-in MPPT", "48V/100Ah lithium battery storage", "WiFi monitoring and mounting options"], specs: [["System range", "5kW - 70kW"], ["Reference PV array", "450W mono panels"], ["Reference inverter", "5kW hybrid inverter"], ["Reference battery", "48V / 100Ah lithium"]] },
+    ],
   },
 ];
 

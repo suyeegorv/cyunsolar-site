@@ -36,6 +36,8 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/charge-controllers/controller-sc-mppt-hq.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/1-600x600.jpg` | Selected charge controller product card | downloaded from user-supplied reference site |
 | `/assets/images/charge-controllers/controller-500v-120a.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/06/6-600x600.jpg` | Selected charge controller product card | downloaded from user-supplied reference site |
 | `/assets/images/charge-controllers/controller-mppt-60a.jpg` | `https://www.suyeego.com/wp-content/uploads/2023/08/%E6%9C%AA%E6%A0%87%E9%A2%98-6-1-600x600.jpg` | Selected charge controller product card | downloaded from user-supplied reference site |
+| `/assets/images/catalog/panel-sygsp.avif` | `https://www.suyeego.com/wp-content/uploads/2024/05/Hf9b9a36bebb44d53a46b87ea96bd3b59V-600x600.avif` | Selected Solar panels product card | downloaded from user-supplied reference site |
+| `/assets/images/catalog/system-solar-kit.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/H6c10513d96d5437cb0e3215bb3ee4dcet-2-600x600.jpg` | Selected Solar systems product card | downloaded from user-supplied reference site |
 | `/assets/images/placeholder.svg` | placeholder | fallback for unavailable product photography | existing |
 
 Generated count: 0. Approved additional count: 11. No arbitrary image URLs are used in source code.
