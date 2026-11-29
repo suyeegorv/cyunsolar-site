@@ -24,6 +24,13 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/batteries/battery-wall-mounted.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E4%B8%BB%E5%9B%BE3-1-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
 | `/assets/images/batteries/battery-gel.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/%E6%9C%AA%E6%A0%87%E9%A2%98-1-1-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
 | `/assets/images/batteries/battery-lithium-51v.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/%E6%9C%AA%E6%A0%87%E9%A2%98-8-600x600.jpg` | Selected Solar batteries product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-fsc-pure-sine.jpg` | `https://www.suyeego.com/wp-content/uploads/2025/03/%E4%B8%BB%E8%A7%86%E5%9B%BE-600x600.png` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygg-hq.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E4%B8%BB%E5%9B%BE1-3-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygg-tm-1100w.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E4%B8%BB%E5%9B%BE1-2-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygm-hq.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/%E6%9C%AA%E6%A0%87%E9%A2%98-10-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygc-ups.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/08/SYGC-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygg-tm-3000w.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/%E6%9C%AA%E6%A0%87%E9%A2%98-1-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/rv-inverters/rv-sygg-hq-plus.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/SYGG-HQ-600x600.jpg` | Selected RV inverters product card | downloaded from user-supplied reference site |
 | `/assets/images/placeholder.svg` | placeholder | fallback for unavailable product photography | existing |
 
 Generated count: 0. Approved additional count: 11. No arbitrary image URLs are used in source code.
