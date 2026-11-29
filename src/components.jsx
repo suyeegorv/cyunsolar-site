@@ -45,7 +45,7 @@ export function Header() {
           {links.map(([label, href]) => <NavLink key={href} className={({ isActive }) => isActive ? "active" : ""} to={href}>{label}</NavLink>)}
           <div className={`nav-dropdown support-dropdown ${supportActive ? "active" : ""}`}>
             <NavLink className="nav-dropdown-trigger" to="/support" aria-haspopup="true" aria-expanded={supportActive}>Support <ChevronDown size={13} /></NavLink>
-            <div className="nav-dropdown-menu" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`}>{policy.title}</Link>)}</div>
+            <div className="nav-dropdown-menu" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`}>{policy.title}</Link>)}<Link to="/support/solar-system-configuration">Solar system configuration</Link></div>
           </div>
         </nav>
         <Link className="header-cta" to="/contact">Request information <ArrowUpRight size={16} /></Link>
@@ -62,7 +62,7 @@ export function Header() {
         {links.map(([label, href]) => <Link key={href} to={href} onClick={() => setOpen(false)} className={location.pathname === href ? "active" : ""}>{label}<ArrowUpRight size={17} /></Link>)}
         <div className="mobile-product-group mobile-support-group">
           <Link to="/support" onClick={() => setOpen(false)} className={location.pathname === "/support" ? "active" : ""}>Support<ArrowUpRight size={17} /></Link>
-          <div className="mobile-product-links" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`} onClick={() => setOpen(false)} className={location.pathname === `/support/${policy.slug}` ? "active" : ""}>{policy.title}<ArrowUpRight size={15} /></Link>)}</div>
+          <div className="mobile-product-links" aria-label="Support pages">{supportPolicies.map((policy) => <Link key={policy.slug} to={`/support/${policy.slug}`} onClick={() => setOpen(false)} className={location.pathname === `/support/${policy.slug}` ? "active" : ""}>{policy.title}<ArrowUpRight size={15} /></Link>)}<Link to="/support/solar-system-configuration" onClick={() => setOpen(false)} className={location.pathname === "/support/solar-system-configuration" ? "active" : ""}>Solar system configuration<ArrowUpRight size={15} /></Link></div>
         </div>
         <Link className="mobile-menu-cta" to="/contact" onClick={() => setOpen(false)}>Request information <ArrowUpRight size={17} /></Link>
       </div>}
