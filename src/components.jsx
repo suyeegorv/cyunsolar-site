@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, X, SunMedium } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Mail, Menu, X, SunMedium } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { cases, guides, productFamilies, solutions } from "./data/site";
 
@@ -73,7 +73,7 @@ export function InquiryBand() {
 }
 
 export function ContactFloat() {
-  return <aside className="contact-float" aria-label="Contact CHUNYUN"><a className="contact-float-button contact-float-whatsapp" href="https://wa.me/8613560222709" target="_blank" rel="noreferrer" aria-label="Contact CHUNYUN on WhatsApp" title="WhatsApp"><MessageCircle size={24} /></a><a className="contact-float-button contact-float-email" href="mailto:kuanzedezhong@126.com" aria-label="Email CHUNYUN" title="Email"><Mail size={23} /></a></aside>;
+  return <aside className="contact-float" aria-label="Contact CHUNYUN"><a className="contact-float-button contact-float-whatsapp" href="https://wa.me/8613560222709" target="_blank" rel="noreferrer" aria-label="Contact CHUNYUN on WhatsApp" title="WhatsApp"><svg className="whatsapp-logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5a12.5 12.5 0 0 0-10.8 18.8L3.5 28.5l6.4-1.7A12.5 12.5 0 1 0 16 3.5Z" fill="none" stroke="currentColor" strokeWidth="2.2"/><path d="M11.7 10.2c.3-.3.7-.4 1.1-.2l1.6 1c.4.2.5.7.3 1.1l-.7 1.1c.8 1.6 2 2.8 3.6 3.6l1.1-.7c.4-.2.9-.1 1.1.3l1 1.6c.2.4.1.8-.2 1.1-.6.6-1.5.9-2.3.7-4.1-1.1-7.3-4.3-8.4-8.4-.2-.8.1-1.7.7-2.2Z" fill="currentColor"/></svg></a><a className="contact-float-button contact-float-email" href="mailto:kuanzedezhong@126.com" aria-label="Email CHUNYUN" title="Email"><Mail size={23} /></a></aside>;
 }
 
 export function Accordion({ title, children }) {

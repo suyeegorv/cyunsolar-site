@@ -229,6 +229,7 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .contact-float { position: fixed; z-index: 20; right: 22px; bottom: 24px; display: grid; gap: 12px; }
 .contact-float-button { display: grid; width: 54px; height: 54px; place-items: center; border-radius: 50%; color: #fff; box-shadow: 0 8px 20px rgba(0,0,0,.22); transition: transform .2s ease, box-shadow .2s ease; }
 .contact-float-button:hover, .contact-float-button:focus-visible { color: #fff; transform: translateY(-3px); box-shadow: 0 12px 24px rgba(0,0,0,.28); }
+.whatsapp-logo { width: 27px; height: 27px; display: block; }
 .contact-float-whatsapp { background: #79df82; }
 .contact-float-email { background: #d96c78; }
 .site-footer { padding: 68px 0 24px; background: var(--color-primary-dark); color: var(--color-on-surface); }
