@@ -200,6 +200,7 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .solution-list-large .solution-row { grid-template-columns: 100px 1fr 50px; padding: 40px 0; }
 .cards-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .guide-card { min-height: 270px; display: flex; flex-direction: column; padding: 26px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.guide-card-image { width: calc(100% + 52px); height: 150px; margin: -26px -26px 22px; object-fit: contain; background: var(--color-surface-muted); border-bottom: 1px solid var(--color-border); }
 .guide-card p { margin-bottom: auto; }
 .cards-two { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .case-card { overflow: hidden; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
@@ -217,7 +218,18 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .inquiry-form input:focus, .inquiry-form select:focus, .inquiry-form textarea:focus { outline: 2px solid var(--color-focus); outline-offset: 1px; }
 .form-note { margin: 0; font-size: 12px; }
 .reading-layout { display: grid; grid-template-columns: 1.4fr .6fr; gap: 72px; align-items: start; }
+.reading-article { min-width: 0; }
 .reading-article h2 { margin-top: 14px; }
+.guide-hero-image { width: 100%; max-height: 360px; object-fit: contain; margin-bottom: 28px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface-muted); }
+.guide-section { margin-top: 36px; }
+.guide-section h3 { margin-bottom: 12px; font-size: 26px; }
+.guide-section p { max-width: 760px; }
+.guide-table-wrap { max-width: 100%; overflow-x: auto; margin-top: 20px; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.guide-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 13px; }
+.guide-table th, .guide-table td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+.guide-table th { color: var(--color-brand); background: var(--color-surface-muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.guide-table td { color: var(--color-muted); line-height: 1.5; }
+.guide-table tr:last-child td { border-bottom: 0; }
 .reading-block, .reading-aside { margin-top: 28px; padding: 22px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface-muted); }
 .reading-block p, .reading-aside p { margin: 8px 0 0; font-size: 14px; }
 .reading-aside { margin-top: 0; display: grid; align-content: start; gap: 8px; }
@@ -282,6 +294,8 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
   .selected-product-card h3, .selected-product-card p { min-height: 0; }
   .detail-visual, .detail-visual img { min-height: 280px; }
   .reading-aside { margin-top: 0; }
+  .guide-hero-image { max-height: 260px; }
+  .guide-card-image { height: 170px; }
   .detail-note { display: grid; align-items: start; gap: 22px; }
   .solution-list-large .solution-row, .solution-row { grid-template-columns: 42px 1fr 30px; gap: 10px; }
   .solution-list-large .solution-row { padding: 28px 0; }
