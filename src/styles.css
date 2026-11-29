@@ -2,7 +2,7 @@
   --color-primary: #0c1310;
   --color-primary-dark: #07100c;
   --color-secondary: #1a2620;
-  --color-tertiary: #e8b44a;
+  --color-tertiary: #8ad36f;
   --color-neutral: #0c1310;
   --color-surface: #131c17;
   --color-surface-muted: #1a2620;
@@ -126,7 +126,7 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .section-heading-row { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
 .solution-list { margin-top: 42px; border-top: 1px solid var(--color-border); }
 .solution-row { display: grid; grid-template-columns: 74px 1fr 40px; gap: 16px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--color-border); }
-.solution-row:hover .row-arrow { color: var(--color-tertiary); transform: translate(2px,-2px); }
+.solution-row:hover .row-arrow { color: var(--color-brand); transform: translate(2px,-2px); }
 .solution-number { color: var(--color-brand); font: 600 16px/1 var(--font-display); }
 .solution-row h3, .solution-row h2 { margin: 0 0 5px; }
 .solution-row p { margin: 0; font-size: 14px; }
@@ -205,7 +205,7 @@ p { color: var(--color-muted); font-size: 16px; line-height: 1.65; }
 .site-footer p { margin-top: 18px; font-size: 13px; line-height: 1.7; }
 .site-footer > .container > div:not(:first-child) { display: grid; align-content: start; gap: 10px; }
 .site-footer a:not(.brand):not(.text-link) { color: var(--color-muted); font-size: 14px; }
-.site-footer a:not(.brand):not(.text-link):hover { color: var(--color-tertiary); }
+.site-footer a:not(.brand):not(.text-link):hover { color: var(--color-brand-hover); }
 .site-footer .text-link { color: var(--color-brand); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; border-top: 1px solid var(--color-border); color: var(--color-muted); font-size: 11px; }
 
