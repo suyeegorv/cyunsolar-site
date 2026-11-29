@@ -6,8 +6,8 @@ import { cases, guides, productFamilies, solutions } from "./data/site";
 export function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const productsActive = location.pathname.startsWith("/products");
   const links = [
-    ["Products", "/products"],
     ["Solutions", "/solutions"],
     ["Guides", "/guides"],
     ["Cases", "/cases"],
@@ -21,6 +21,12 @@ export function Header() {
           <span><strong>CHUNYUN</strong><small>NEW ENERGY</small></span>
         </Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
+          <div className={`nav-dropdown ${productsActive ? "active" : ""}`}>
+            <NavLink className="nav-dropdown-trigger" to="/products" aria-haspopup="true" aria-expanded={productsActive}>Products <ChevronDown size={13} /></NavLink>
+            <div className="nav-dropdown-menu" aria-label="Product categories">
+              {productFamilies.map((item) => <Link key={item.slug} to={`/products/${item.slug}`}>{item.title}</Link>)}
+            </div>
+          </div>
           {links.map(([label, href]) => <NavLink key={href} className={({ isActive }) => isActive ? "active" : ""} to={href}>{label}</NavLink>)}
         </nav>
         <Link className="header-cta" to="/contact">Request information <ArrowUpRight size={16} /></Link>
@@ -28,6 +34,12 @@ export function Header() {
       </div>
       {open && <div className="mobile-menu" data-component="mobile-navigation">
         <div className="mobile-menu-top"><span>Explore CHUNYUN</span><button aria-label="Close navigation" onClick={() => setOpen(false)}><X /></button></div>
+        <div className={`mobile-product-group ${productsActive ? "active" : ""}`}>
+          <Link to="/products" onClick={() => setOpen(false)} className={location.pathname === "/products" ? "active" : ""}>Products<ArrowUpRight size={17} /></Link>
+          <div className="mobile-product-links" aria-label="Product categories">
+            {productFamilies.map((item) => <Link key={item.slug} to={`/products/${item.slug}`} onClick={() => setOpen(false)} className={location.pathname === `/products/${item.slug}` ? "active" : ""}>{item.title}<ArrowUpRight size={15} /></Link>)}
+          </div>
+        </div>
         {links.map(([label, href]) => <Link key={href} to={href} onClick={() => setOpen(false)} className={location.pathname === href ? "active" : ""}>{label}<ArrowUpRight size={17} /></Link>)}
         <Link className="mobile-menu-cta" to="/contact" onClick={() => setOpen(false)}>Request information <ArrowUpRight size={17} /></Link>
       </div>}
