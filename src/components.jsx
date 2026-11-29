@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowUpRight, ChevronDown, Menu, X, SunMedium } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, X, SunMedium } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { cases, guides, productFamilies, solutions } from "./data/site";
 
@@ -70,6 +70,10 @@ export function ProductCard({ item }) {
 
 export function InquiryBand() {
   return <section className="inquiry-band" data-component="inquiry-band"><div className="container inquiry-inner"><div><span className="eyebrow eyebrow-amber">Project conversation</span><h2>Bring us the system question.</h2><p>Share the application, the product scope and the information you already have. We will use the approved brief to shape the next step.</p></div><Link className="button button-accent" to="/contact">Start an inquiry <ArrowUpRight size={17} /></Link></div></section>;
+}
+
+export function ContactFloat() {
+  return <aside className="contact-float" aria-label="Contact CHUNYUN"><a className="contact-float-button contact-float-whatsapp" href="https://wa.me/8613560222709" target="_blank" rel="noreferrer" aria-label="Contact CHUNYUN on WhatsApp" title="WhatsApp"><MessageCircle size={24} /></a><a className="contact-float-button contact-float-email" href="mailto:kuanzedezhong@126.com" aria-label="Email CHUNYUN" title="Email"><Mail size={23} /></a></aside>;
 }
 
 export function Accordion({ title, children }) {
