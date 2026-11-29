@@ -64,7 +64,8 @@ export function PageIntro({ eyebrow, title, copy }) {
 }
 
 export function ProductCard({ item }) {
-  return <article className="product-card" data-component="product-card"><div className="product-image"><img src={item.image} alt="Solar system product category" loading="lazy" /></div><div className="product-card-body"><span className="card-kicker">{item.kicker}</span><h3>{item.title}</h3><p>{item.copy}</p>{item.series && <div className="series-list"><span>Public reference series</span><ul>{item.series.slice(0, 4).map((series) => <li key={series}>{series}</li>)}</ul>{item.series.length > 4 && <small>+ {item.series.length - 4} more series to confirm</small>}</div>}<Link className="text-link" to={`/products/${item.slug}`}>Open category <ArrowUpRight size={15} /></Link></div></article>;
+  const categoryPath = `/products/${item.slug}`;
+  return <article className="product-card" data-component="product-card"><Link className="product-image product-category-media" to={categoryPath}><img src={item.image} alt={`${item.title} product category`} loading="lazy" /></Link><div className="product-card-body"><span className="card-kicker">{item.kicker}</span><h3><Link className="product-category-title" to={categoryPath}>{item.title}</Link></h3><p>{item.copy}</p>{item.series && <div className="series-list"><span>Public reference series</span><ul>{item.series.slice(0, 4).map((series) => <li key={series}>{series}</li>)}</ul>{item.series.length > 4 && <small>+ {item.series.length - 4} more series to confirm</small>}</div>}<Link className="text-link" to={categoryPath}>Open category <ArrowUpRight size={15} /></Link></div></article>;
 }
 
 export function InquiryBand() {
