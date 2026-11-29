@@ -14,6 +14,13 @@ export const productFamilies = [
     copy: "Inverter products for converting stored DC energy into usable AC power.",
     image: "/assets/images/product-solar-inverter.jpg",
     series: ["SYGIP-6KW hybrid inverter", "SYGMAX Solar Inverter 3KW", "SYGEP Dual Voltage Inverter", "SYGMAX Hybrid Solar Inverter", "SYGPLUS solar inverter", "SYGHB solar inverter"],
+    products: [
+      { title: "SUYEEGO SYGIP-6KW hybrid inverter", copy: "SUYEEGO 6kw IP65 hybrid solar inverter", image: "/assets/images/inverters/inverter-sygip-6kw.jpg", source: "https://www.suyeego.com/product/ip65-hybrid-solar-inverter/" },
+      { title: "SYGMAX Solar Inverter 3KW", copy: "MPPT solar inverter for 12V and 24V off-grid systems", image: "/assets/images/inverters/inverter-sygmax-3kw.jpg", source: "https://www.suyeego.com/product/suyeego-mppt-solar-inverter-2200va-12v-3200va-24v-off-grid-inverter/" },
+      { title: "SYGEP Dual Voltage Inverter", copy: "12V/24V pure sine wave inverter with built-in MPPT", image: "/assets/images/inverters/inverter-sygep-dual-voltage.jpg", source: "https://www.suyeego.com/product/suyeego-dual-voltage-12-24v-solar-inverter-4-2kw-pure-sine-wave-inverter-with-mppt-solar-charge-controller/" },
+      { title: "SYGPLUS solar inverter", copy: "Hybrid pure sine wave inverter series from 1.5kW to 12kW", image: "/assets/images/inverters/inverter-sygplus.jpg", source: "https://www.suyeego.com/product/sygplus-solar-inverter-1-5kw-12kw/" },
+      { title: "SYGHB solar inverter", copy: "Solar inverter series with integrated MPPT charge controller", image: "/assets/images/inverters/inverter-syghb.jpg", source: "https://www.suyeego.com/product/syghb-solar-inverter/" },
+    ],
   },
   {
     slug: "solar-batteries",

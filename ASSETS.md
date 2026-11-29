@@ -14,8 +14,13 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/product-rv-inverter.jpg` | `https://www.suyeego.com/wp-content/uploads/2026/01/RV-inverter.jpg` | RV inverters product card | downloaded |
 | `/assets/images/product-charge-controller.jpg` | user-provided revised image | Charge controllers product card | replaced and approved for this update |
 | `/assets/images/product-solar-system.jpg` | `https://www.suyeego.com/wp-content/uploads/2026/01/solar-system-2.jpg` | Solar systems product card | downloaded |
+| `/assets/images/inverters/inverter-sygip-6kw.jpg` | `https://www.suyeego.com/wp-content/uploads/2026/04/10-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/inverters/inverter-sygmax-3kw.jpg` | `https://www.suyeego.com/wp-content/uploads/2025/05/15-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/inverters/inverter-sygep-dual-voltage.jpg` | `https://www.suyeego.com/wp-content/uploads/2025/05/7-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/inverters/inverter-sygplus.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/04/9-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
+| `/assets/images/inverters/inverter-syghb.jpg` | `https://www.suyeego.com/wp-content/uploads/2023/08/%E6%9C%AA%E6%A0%87%E9%A2%98-4-2-600x600.jpg` | Selected Solar inverters product card | downloaded from user-supplied reference site |
 | `/assets/images/placeholder.svg` | placeholder | fallback for unavailable product photography | existing |
 
-Generated count: 0. Approved additional count: 6. No arbitrary image URLs are used in source code.
+Generated count: 0. Approved additional count: 11. No arbitrary image URLs are used in source code.
 
 Content boundary: the current draft uses the confirmed company name and broad business scope. Series names shown in product cards are explicitly labelled as public reference series from www.suyeego.com and are not yet claimed as CHUNYUN-approved catalogue data. Model specifications, ratings, prices, certifications, production claims, contact details and customer outcomes remain absent until supplied and verified.
