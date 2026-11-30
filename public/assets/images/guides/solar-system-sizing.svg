@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar system sizing illustration</title><desc>Simple line drawing of an energy balance scale between solar generation and daily loads.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M450 95v275M330 420h240M290 95h320"/><path d="M450 95 300 180M450 95l150 85"/>
+<path d="M300 180v35M600 180v35M205 215h190M505 215h190"/>
+<path d="M205 215 235 325h130l30-110M505 215l30 110h130l30-110"/>
+<circle cx="450" cy="95" r="18"/>
+</g>
+<g fill="#e8efeA" font-family="Arial, sans-serif" font-size="25" font-weight="700"><text x="200" y="380">DAILY LOAD</text><text x="545" y="380">PV + STORAGE</text><text x="315" y="55">ENERGY BALANCE</text></g>
+</svg>

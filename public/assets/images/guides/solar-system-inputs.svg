@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar system configuration inputs illustration</title><desc>Simple line drawing of sunlight, a home load and a clock feeding a solar system brief.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="125" r="48"/><path d="M150 45v-22M150 227v22M70 125H48M252 125h-22M94 69 78 53M206 181l16 16M206 69l16-16M94 181l-16 16"/>
+<path d="M120 310h160l35 125H85z"/><path d="M200 310v125M120 372h220"/>
+<circle cx="600" cy="145" r="76"/><path d="M600 145V95M600 145l39 26"/>
+<path d="M410 360h180M590 360h120M710 360l55 55M710 360l55-55"/>
+<rect x="490" y="360" width="220" height="95" rx="14"/><path d="M530 393h140M530 423h95"/>
+</g>
+<g fill="#e8efeA" font-family="Arial, sans-serif" font-size="24" font-weight="700"><text x="90" y="485">SUNLIGHT</text><text x="530" y="260">LOAD</text><text x="575" y="485">WORKING TIME</text></g>
+</svg>

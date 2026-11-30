@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Off-grid solar system illustration</title><desc>Simple line drawing of an off-grid cabin connected to solar panels and a battery.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 275 240 155l140 120v145H100zM190 420V310h90v110M320 210h85l35 55v155h-85"/>
+<rect x="535" y="120" width="190" height="125"/><path d="M535 182h190M630 120v125M535 120l190 125M725 120 535 245"/>
+<rect x="570" y="315" width="130" height="90" rx="12"/><path d="M600 295v20M670 295v20M600 350h70M600 380h45"/>
+<path d="M380 330h190M420 265h115M535 265v50"/>
+</g>
+<g fill="#e8efeA" font-family="Arial, sans-serif" font-size="25" font-weight="700"><text x="125" y="465">HOME</text><text x="555" y="285">PV</text><text x="575" y="445">STORAGE</text></g>
+</svg>

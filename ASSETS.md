@@ -39,7 +39,12 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/catalog/panel-sygsp.avif` | `https://www.suyeego.com/wp-content/uploads/2024/05/Hf9b9a36bebb44d53a46b87ea96bd3b59V-600x600.avif` | Selected Solar panels product card | downloaded from user-supplied reference site |
 | `/assets/images/catalog/system-solar-kit.jpg` | `https://www.suyeego.com/wp-content/uploads/2024/05/H6c10513d96d5437cb0e3215bb3ee4dcet-2-600x600.jpg` | Selected Solar systems product card | downloaded from user-supplied reference site |
 | `/assets/images/placeholder.svg` | placeholder | fallback for unavailable product photography | existing |
+| `/assets/images/guides/solar-system-inputs.svg` | generated simple line illustration | Solar system configuration inputs guide | generated |
+| `/assets/images/guides/solar-system-components.svg` | generated simple line illustration | Solar system components guide | generated |
+| `/assets/images/guides/solar-system-sizing.svg` | generated simple line illustration | Solar system sizing guide | generated |
+| `/assets/images/guides/off-grid-solar-system.svg` | generated simple line illustration | Off-grid solar system guide | generated |
+| `/assets/images/guides/solar-system-review.svg` | generated simple line illustration | Solar system final review guide | generated |
 
-Generated count: 0. Approved additional count: 11. No arbitrary image URLs are used in source code.
+Generated count: 5. Approved additional count: 11. No arbitrary image URLs are used in source code.
 
 Content boundary: the current draft uses the confirmed company name and broad business scope. Series names shown in product cards are explicitly labelled as public reference series from www.suyeego.com and are not yet claimed as CHUNYUN-approved catalogue data. Model specifications, ratings, prices, certifications, production claims, contact details and customer outcomes remain absent until supplied and verified.

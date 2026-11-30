@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar system review checklist illustration</title><desc>Simple line drawing of a checklist with a panel, battery and inverter symbols.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="170" y="75" width="560" height="370" rx="18"/><path d="M280 145h330M280 220h330M280 295h330M280 370h250"/>
+<path d="M215 138l18 18 32-38M215 213l18 18 32-38M215 288l18 18 32-38M215 363l18 18 32-38"/>
+<circle cx="660" cy="145" r="30"/><path d="M645 145l12 12 22-27"/>
+</g>
+<g fill="#e8efeA" font-family="Arial, sans-serif" font-size="25" font-weight="700"><text x="310" y="490">CHECK BEFORE YOU BUILD</text></g>
+</svg>

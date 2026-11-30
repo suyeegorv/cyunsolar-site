@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar system components illustration</title><desc>Simple line drawing connecting solar panels, a battery, an inverter and household loads.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="105" width="190" height="130"/><path d="M70 170h190M165 105v130M70 105l190 130M260 105 70 235"/>
+<rect x="350" y="105" width="150" height="130" rx="12"/><path d="M385 85v20M465 85v20M385 145h80M385 185h55"/>
+<rect x="610" y="95" width="150" height="150" rx="14"/><path d="M640 135h90M640 175h90M640 215h55"/>
+<path d="M260 170h90M500 170h110M760 170h70M805 170v120"/>
+<path d="M740 350h125M780 350v75M825 350v75M760 425h100"/>
+</g>
+<g fill="#e8efeA" font-family="Arial, sans-serif" font-size="24" font-weight="700"><text x="83" y="290">PV ARRAY</text><text x="355" y="290">BATTERY</text><text x="630" y="290">INVERTER</text><text x="742" y="470">LOADS</text></g>
+</svg>
