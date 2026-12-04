@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar charge controller basics illustration</title><desc>Simple line drawing of a solar panel, controller, battery and load.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="55" y="100" width="190" height="125"/><path d="M55 162h190M150 100v125M55 100l190 125M245 100 55 225"/>
+<rect x="355" y="125" width="190" height="105" rx="14"/><path d="M390 165h120M390 195h80"/>
+<rect x="670" y="105" width="130" height="115" rx="12"/><path d="M700 85v20M770 85v20M700 155h70M700 185h42"/>
+<path d="M245 162h110M545 177h125M735 220v100M735 320H470"/>
+<path d="M420 320h190v90H420zM455 350h120M455 380h75"/>
+</g>
+<g fill="#e8efea" font-family="Arial, sans-serif" font-size="24" font-weight="700"><text x="82" y="280">PV ARRAY</text><text x="380" y="270">CONTROLLER</text><text x="685" y="270">BATTERY</text><text x="440" y="450">LOAD</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>Solar charge controller sizing illustration</title><desc>Simple line drawing of a measurement dial and controller rating checklist.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="270" cy="250" r="135"/><path d="M270 250 340 175M190 350h160M190 350v35M350 350v35"/>
+<path d="M175 170l18 18M220 135l10 24M270 125v25M320 135l-10 24M365 170l-18 18"/>
+<rect x="520" y="115" width="245" height="270" rx="16"/><path d="M575 175h135M575 235h135M575 295h135M575 355h100"/>
+<path d="M545 168l14 14 24-29M545 228l14 14 24-29M545 288l14 14 24-29M545 348l14 14 24-29"/>
+</g>
+<g fill="#e8efea" font-family="Arial, sans-serif" font-size="25" font-weight="700"><text x="210" y="475">CURRENT</text><text x="555" y="85">CHECK RATINGS</text></g>
+</svg>

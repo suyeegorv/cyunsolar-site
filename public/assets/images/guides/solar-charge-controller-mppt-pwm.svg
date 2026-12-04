@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title>MPPT and PWM solar charge controller illustration</title><desc>Simple line drawing comparing two controller paths from panels to a battery.</desc>
+<rect width="900" height="520" rx="28" fill="#131c17"/>
+<g fill="none" stroke="#8ad36f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="85" width="155" height="100"/><path d="M70 135h155M148 85v100M70 85l155 100M225 85 70 185"/>
+<rect x="70" y="315" width="155" height="100"/><path d="M70 365h155M148 315v100M70 315l155 100M225 315 70 415"/>
+<rect x="350" y="90" width="180" height="90" rx="12"/><rect x="350" y="320" width="180" height="90" rx="12"/>
+<rect x="700" y="205" width="125" height="110" rx="12"/><path d="M730 185v20M795 185v20M730 250h65M730 280h42"/>
+<path d="M225 135h125M530 135h100l70 75M225 365h125M530 365h100l70-50"/>
+</g>
+<g fill="#e8efea" font-family="Arial, sans-serif" font-size="25" font-weight="700"><text x="390" y="145">MPPT</text><text x="397" y="375">PWM</text><text x="700" y="350">BATTERY</text><text x="88" y="245">ARRAY A</text><text x="88" y="475">ARRAY B</text></g>
+</svg>

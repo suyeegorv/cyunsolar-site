@@ -44,7 +44,12 @@ All runtime images are local files under `public/assets/images/`. The source URL
 | `/assets/images/guides/solar-system-sizing.svg` | generated simple line illustration | Solar system sizing guide | generated |
 | `/assets/images/guides/off-grid-solar-system.svg` | generated simple line illustration | Off-grid solar system guide | generated |
 | `/assets/images/guides/solar-system-review.svg` | generated simple line illustration | Solar system final review guide | generated |
+| `/assets/images/guides/solar-charge-controller-basics.svg` | generated simple line illustration | Solar charge controller basics guide | generated |
+| `/assets/images/guides/solar-charge-controller-mppt-pwm.svg` | generated simple line illustration | MPPT vs PWM controller guide | generated |
+| `/assets/images/guides/solar-charge-controller-sizing.svg` | generated simple line illustration | Solar charge controller sizing guide | generated |
+| `/assets/images/guides/solar-charge-controller-installation.svg` | generated simple line illustration | Solar charge controller installation guide | generated |
+| `/assets/images/guides/solar-charge-controller-troubleshooting.svg` | generated simple line illustration | Solar charge controller troubleshooting guide | generated |
 
-Generated count: 5. Approved additional count: 11. No arbitrary image URLs are used in source code.
+Generated count: 10. Approved additional count: 11. No arbitrary image URLs are used in source code.
 
 Content boundary: the current draft uses the confirmed company name and broad business scope. Series names shown in product cards are explicitly labelled as public reference series from www.suyeego.com and are not yet claimed as CHUNYUN-approved catalogue data. Model specifications, ratings, prices, certifications, production claims, contact details and customer outcomes remain absent until supplied and verified.
